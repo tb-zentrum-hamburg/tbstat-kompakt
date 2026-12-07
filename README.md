@@ -2,7 +2,7 @@
 
 Öffentliche Seite "TB Statistik kompakt" des Tuberkulose-Zentrums Hamburg: interaktive Kurzfassung mit freigegebenen, aggregierten Jahreswerten. Die Seite wird einmal jährlich aktualisiert, nicht unterjährig.
 
-- Datei: `tb-statistik-kompakt.html` (Single-File-HTML, ohne Passwort); `tb-dashboard.html`, `tb-statistik.html` und `index.html` leiten dorthin weiter
+- Datei: `tb-statistik-kompakt.html` (Single-File-HTML, ohne Passwort); `index.html` leitet dorthin weiter
 - Die passwortgeschützte Fassung liegt im Repository `tbstat-portal`.
 
 Die Version steht im Fußbereich der Seite und als Git-Tag `vX.Y`. Jede Änderung erhält einen Changelog-Eintrag und eine Commit-Nachricht `Dashboard vX.Y: …`.
@@ -26,3 +26,4 @@ Die Version steht im Fußbereich der Seite und als Git-Tag `vX.Y`. Jede Änderun
 - v1.14 (05.12.2026): Anlass der Diagnose: Hinweis ergänzt, dass die Auswertung für 2017 noch nicht vorgenommen worden ist (Untertitel der Karte und Hinweise zu den Zahlen). Zahlen unverändert.
 - v1.15 (05.12.2026): Infektiosität der Lungentuberkulose: Hinweis zu 2017 und 2018 um das Wort „noch“ ergänzt („… noch nicht vorgenommen worden“). Zahlen unverändert.
 - v1.16 (07.12.2026): Umbenennung von „Dashboard“ in „TB Statistik kompakt“, da die Seite nur einmal jährlich und nicht unterjährig aktualisiert wird. Seite von `tb-dashboard.html` in `tb-statistik-kompakt.html` umbenannt; `tb-dashboard.html`, `tb-statistik.html` und `index.html` bleiben als Weiterleitungen bestehen, damit alte Links weiter funktionieren. Seitentitel und Hinweistext angepasst. Zahlen unverändert.
+- v1.17 (07.12.2026): Die Weiterleitungen `tb-dashboard.html` und `tb-statistik.html` entfernt; nur noch `index.html` leitet auf `tb-statistik-kompakt.html` weiter. Alte Links auf `tb-dashboard.html` und `tb-statistik.html` funktionieren nicht mehr. Zahlen unverändert.
